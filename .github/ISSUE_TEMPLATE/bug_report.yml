@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in MouseTrap doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Security problems go to private reporting instead: Security > Report a vulnerability.
+  - type: input
+    id: version
+    attributes:
+      label: MouseTrap version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: "MacBook Air M3, macOS 26.1"
+    validations:
+      required: true
+  - type: input
+    id: displays
+    attributes:
+      label: Displays
+      description: How many screens, and their arrangement.
+      placeholder: "Built-in + one external above"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened
+    validations:
+      required: true

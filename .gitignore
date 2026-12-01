@@ -1,0 +1,4 @@
+MouseTrap.app/
+.DS_Store
+*.dSYM/
+dist/

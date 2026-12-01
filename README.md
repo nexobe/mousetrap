@@ -4,8 +4,6 @@ A free, open-source pointer finder for macOS.
 
 MouseTrap draws a bright, high-contrast ring around your pointer when you move or click. When you need more help, lines cross the whole screen and meet at the pointer, so you can find it at a glance. It is useful on large screens, on several screens, on busy backgrounds, and for anyone who wants a pointer that is easier to see.
 
-<!-- TODO: add a short GIF here, e.g. docs/demo.gif -->
-
 ## Features
 
 - **Ring on movement.** A yellow ring with a black edge follows the pointer. It is visible on light and dark backgrounds. It fades when the mouse is still.

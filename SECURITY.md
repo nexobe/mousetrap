@@ -6,7 +6,8 @@ macOS permission. We still treat security reports seriously.
 ## Report a problem
 
 Do not open a public issue. Use GitHub's private reporting instead:
-**Security → Report a vulnerability** on this repository.
+[report a vulnerability](https://github.com/nexobe/mousetrap/security/advisories/new)
+(**Security → Report a vulnerability** on this repository).
 
 Include the MouseTrap version, your macOS version, the steps to reproduce, and what an attacker can do.
 We reply within 3 working days and keep you informed until a fix ships.
